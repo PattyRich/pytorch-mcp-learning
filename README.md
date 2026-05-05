@@ -43,3 +43,5 @@ The `classify_image` tool will be available. Ask Claude to classify any image by
 
 ## Classes
 The model can classify: plane, car, bird, cat, deer, dog, frog, horse, ship, truck
+
+> **Note:** Expect ~70% accuracy on real-world images — cats and dogs are notoriously easy to confuse at 32x32 resolution!
