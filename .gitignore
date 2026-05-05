@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environment
+.env
+
+# Model weights
+*.pth
+
+# CIFAR-10 data
+data/
+
+# Test images
+pics/
+
+# Claude Desktop config (contains local paths)
+claude_desktop_config.json
